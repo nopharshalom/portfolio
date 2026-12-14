@@ -16,7 +16,7 @@
 
    3. Leave both empty: the box shows a "connect spotify" placeholder. */
 window.NOW_PLAYING = {
-  track: "",
+  track: "https://open.spotify.com/track/61Qhe2mHSLhUE04QeK4lkD",
   endpoint: "",
   refreshMinutes: 3
 };
@@ -34,7 +34,7 @@ window.NOW_PLAYING = {
     if (id && id === shown) return;
     shown = id;
     var head = '<p class="np-label"><span class="np-eq" aria-hidden="true"><i></i><i></i><i></i></span>' +
-      (live ? "currently playing" : "on repeat lately") + "</p>";
+      "currently playing" + "</p>";
     if (id) {
       box.innerHTML = head + '<iframe title="Spotify player" src="https://open.spotify.com/embed/track/' + id +
         '?utm_source=generator&theme=0" width="100%" height="152" frameborder="0" loading="lazy" ' +
