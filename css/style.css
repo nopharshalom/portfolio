@@ -488,3 +488,23 @@ img, video { -webkit-user-drag: none; user-select: none; -webkit-user-select: no
 .intro-collage .memoji { position: absolute; width: 21%; left: 46%; top: 24%; z-index: 5; transform: rotate(-8deg);
   border-radius: 50%; filter: drop-shadow(0 0 0 #fff) drop-shadow(3px 0 0 #fff) drop-shadow(-3px 0 0 #fff) drop-shadow(0 3px 0 #fff) drop-shadow(0 -3px 0 #fff) drop-shadow(3px 6px 8px rgba(59,38,24,.2)); }
 @media (max-width: 860px) { .intro-collage { height: clamp(420px, 110vw, 620px); } }
+
+/* About: things I like collage */
+.likes { position: relative; height: clamp(700px, 64vw, 840px); margin-top: 28px; }
+.likes > * { position: absolute; margin: 0; }
+.likes .l-park { width: 30%; left: 0; top: 2%; --r: -4deg; z-index: 2; }
+.likes .l-gif { width: 40%; left: 27%; top: 6%; --r: 3deg; z-index: 3; }
+.likes .l-t1 { left: 30%; top: 40%; --r: -3deg; z-index: 4; }
+.likes .l-latte { width: 34%; right: 0; top: 0; transform: rotate(5deg); z-index: 2; }
+.likes .l-froyo { width: 32%; right: 2%; top: 30%; --r: -4deg; z-index: 3; }
+.likes .l-t2 { right: 24%; top: 50%; --r: 2deg; z-index: 4; }
+.likes .l-kid { width: 26%; left: 10%; top: 54%; transform: rotate(-3deg); z-index: 2; }
+.likes .l-t3 { left: 36%; top: 80%; --r: -2deg; z-index: 4; }
+.like-sticker { height: auto; filter: drop-shadow(0 0 0 #fff) drop-shadow(4px 0 0 #fff) drop-shadow(-4px 0 0 #fff) drop-shadow(0 4px 0 #fff) drop-shadow(0 -4px 0 #fff) drop-shadow(4px 8px 10px rgba(59,38,24,.2)); }
+.like-note { background: var(--card); border-radius: 16px; padding: 14px 20px; font-size: clamp(18px, 1.8vw, 26px); line-height: 1.15; letter-spacing: -.02em; transform: rotate(var(--r, 0deg)); }
+.like-note span { font-size: .72em; color: var(--denim-dk); }
+@media (max-width: 760px) {
+  .likes { height: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 22px 14px; align-items: center; }
+  .likes > * { position: relative; left: auto !important; right: auto !important; top: auto !important; width: auto !important; }
+  .likes .l-gif, .likes .l-t1, .likes .l-t2, .likes .l-t3 { grid-column: 1 / -1; justify-self: center; }
+}

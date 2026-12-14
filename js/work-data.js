@@ -2909,7 +2909,7 @@ window.CASE_CONTENT = {
   },
   {
    "t": "p",
-   "text": "A team project with Usman Ali and Kenechukwu Okoroafor at Cornell Tech."
+   "text": "A team project with two fellow classmates at Cornell Tech."
   },
   {
    "t": "img",
@@ -3022,7 +3022,7 @@ window.CASE_CONTENT = {
   },
   {
    "t": "p",
-   "text": "A team project (Team 711) with Rahul Devasia and Haoyang Song at Cornell Tech: an iOS and Android app, a Python service and a recommendation model trained on MTA data."
+   "text": "A team project with two fellow classmates at Cornell Tech: an iOS and Android app, a Python service and a recommendation model trained on MTA data."
   },
   {
    "t": "link",
@@ -3163,7 +3163,7 @@ window.CASE_CONTENT = {
  "longway": [
   {
    "t": "p",
-   "text": "In Manhattan's Community District 9, steep hills, stations with only stairs, and slow streets can make it harder to reach medical care. Viha Srinivas and I walked the district, mapped its slope, station access, disability rates and bus speeds, and wrote it up as an interactive ArcGIS StoryMap (published September 18, 2026)."
+   "text": "In Manhattan's Community District 9, steep hills, stations with only stairs, and slow streets can make it harder to reach medical care. A fellow classmate and I walked the district, mapped its slope, station access, disability rates and bus speeds, and wrote it up as an interactive ArcGIS StoryMap (published September 18, 2026)."
   },
   {
    "t": "link",
