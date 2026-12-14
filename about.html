@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About · Nophar Shalom</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/style.css?v=38">
+</head>
+<body>
+
+  <nav class="nav">
+    <a class="logo" href="index.html" aria-label="Nophar Shalom, home"><img src="assets/logo.png" alt="" width="54" height="54"></a>
+    <div class="nav-links">
+      <a class="pill sketch" href="case-studies.html">case studies</a>
+      <a class="pill sketch" href="other-works.html">other work</a>
+      <a class="pill sketch" href="about.html">about</a>
+      <a class="pill sketch hide-sm" href="#contact">contact</a>
+    </div>
+  </nav>
+
+  <main>
+    <header class="page-head" style="padding-bottom:0">
+      <div class="wrap about-grid">
+        <div>
+          <h1 class="big">hi, I'm Nophar.</h1>
+          <svg class="squiggle rough" viewBox="0 0 320 20" aria-hidden="true"><path d="M4 12 C40 4, 70 18, 110 10 S180 4, 220 12 S290 16, 316 7" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg>
+          <p class="lede" style="margin-top:26px">A UX/UI engineer who likes building things you can touch, hear and walk through.</p>
+          <p class="body" style="margin-top:22px">I combine cognitive science (Design &amp; Interaction) from UC San Diego with Connective Media at Cornell Tech. I move between Figma, the Adobe suite and code, and I care most about digital experiences that feel intuitive and centred on the people using them.</p>
+          <p class="body hint">Add a few lines here: what you're curious about right now, what you're listening to, what you do away from the screen.</p>
+          <div class="footer-links"><a class="pill sketch solid" href="#contact">get in touch</a><a class="pill sketch" href="#">résumé (pdf)</a></div>
+        </div>
+        <div class="about-collage">
+          <img class="me-cutout reveal" id="me" src="assets/me-cutout.webp" alt="Me sitting on a ledge in Brooklyn, listening to music on wired earbuds" width="539" height="1065">
+          <svg class="me-wire" id="me-wire" aria-hidden="true"><path d="" fill="none"/><rect width="0" height="0"/></svg>
+          <div class="np-card sketch reveal" id="now-playing" aria-live="polite"></div>
+          <figure class="cut a3 reveal" style="--tr:-6deg"><span class="tape"></span><div class="paper"><img src="assets/sketchbook.webp" alt="A page from my sketchbook" style="--ar:1/1"></div></figure>
+        </div>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="wrap">
+        <h2 class="mid reveal">education</h2>
+        <div class="tickets">
+          <div class="ticket sketch reveal" style="--r:-1.2deg"><span class="when">Aug 2025 – present</span><h3>Jacobs Technion-Cornell Dual MS</h3><p class="muted">Concentration in Connective Media</p><p class="where">Cornell Tech</p></div>
+          <div class="ticket sketch reveal" style="--r:.8deg"><span class="when">Sept 2023 – June 2025</span><h3>B.S. Cognitive Science</h3><p class="muted">Specialization in Design &amp; Interaction</p><p class="where">UC San Diego</p></div>
+          <div class="ticket sketch reveal" style="--r:-.5deg"><span class="when">Apr 2020 – Nov 2022</span><h3>Web Design &amp; Graphic Design</h3><p class="muted">Two certificates</p><p class="where">Foothill College</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="wrap">
+        <h2 class="mid reveal">things I'm good with</h2>
+        <div class="stickers reveal" id="skills"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <svg class="footer-line rough" viewBox="0 0 1000 12" preserveAspectRatio="none" aria-hidden="true"><path d="M0 6 C200 2, 400 10, 600 5 S900 3, 1000 7" fill="none" stroke="#3B2618" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg>
+    <div class="wrap">
+      <h2 class="footer-big">building things that <em>matter</em>.</h2>
+      <div class="footer-links">
+        <a class="pill sketch solid" href="mailto:nophar.shalom@gmail.com">email me</a>
+        <a class="pill sketch" href="https://www.linkedin.com/in/nopharshalom/" target="_blank" rel="noopener">linkedin ↗</a>
+        <a class="pill sketch" href="https://github.com/nopharshalom" target="_blank" rel="noopener">github ↗</a>
+        <a class="pill sketch" href="https://instagram.com/nopharss" target="_blank" rel="noopener">instagram ↗</a>
+        <a class="pill sketch" href="https://www.youtube.com/@nopharshalom" target="_blank" rel="noopener">youtube ↗</a>
+      </div>
+      <div class="footer-bottom"><span>designed &amp; built by Nophar Shalom</span><span>© <span data-year></span></span></div>
+    </div>
+  </footer>
+
+  <script src="js/projects.js?v=38"></script>
+  <script src="js/drawings.js?v=38"></script>
+  <script src="js/main.js?v=38"></script>
+  <script src="js/now-playing.js?v=38"></script>
+  <script src="js/about.js?v=38"></script>
+</body>
+</html>
