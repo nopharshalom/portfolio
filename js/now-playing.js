@@ -72,8 +72,8 @@ window.NOW_PLAYING = {
     var d = "M" + x1 + " " + y1 + " C" + (x1 + 10) + " " + (y1 + sag) + ", " + (x2 - (right ? 70 : 0)) + " " + (y2 + (right ? sag * 0.8 : -sag)) + ", " + x2 + " " + y2;
     svg.querySelector("path").setAttribute("d", d);
     var jack = svg.querySelector("rect");   // the plug going into the box
-    jack.setAttribute("width", right ? 16 : 9); jack.setAttribute("height", right ? 9 : 16);
-    jack.setAttribute("x", right ? x2 - 14 : x2 - 4.5); jack.setAttribute("y", right ? y2 - 4.5 : y2 - 14);
+    jack.setAttribute("width", right ? 11 : 5); jack.setAttribute("height", right ? 5 : 11);
+    jack.setAttribute("x", right ? x2 - 10 : x2 - 2.5); jack.setAttribute("y", right ? y2 - 2.5 : y2 - 10);
     jack.setAttribute("rx", 2);
   }
   if (me.complete) draw(); else me.addEventListener("load", draw);
