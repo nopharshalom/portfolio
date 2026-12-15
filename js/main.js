@@ -147,7 +147,8 @@
       if (hasText) {
         var range = document.createRange(); range.selectNodeContents(el);
         Array.prototype.forEach.call(range.getClientRects(), function (r) { push(r, 12); });
-      } else if (el.matches(KEEP_CLEAR)) push(el.getBoundingClientRect(), 10);
+      }
+      if (el.matches(KEEP_CLEAR)) push(el.getBoundingClientRect(), el.matches(".pill, .tag") ? 14 : 10);
       if (el.matches(".reveal")) push(el.getBoundingClientRect(), 34); // slides in later
     });
     return out;
@@ -216,6 +217,6 @@
   }
 
   var timer;
-  window.addEventListener("load", place);
+  window.addEventListener("load", function () { place(); setTimeout(place, 1500); });
   window.addEventListener("resize", function () { clearTimeout(timer); timer = setTimeout(place, 250); });
 })();
