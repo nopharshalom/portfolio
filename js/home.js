@@ -50,13 +50,19 @@
       var rot = [-5, 3, -2, 4, -3], jy = [0, -20, 12, -14, 6];
       for (var i = 0; i < n; i++) finals.push({ x: x0 + i * (FS + gap), y: vh * 0.56 + jy[i % 5], r: rot[i % 5] });
     } else {
-      FS = Math.min(vw * 0.34, vh * 0.16, 170);
-      var c0 = vw * 0.29, c1 = vw * 0.71, r0 = vh * 0.3, gapY = FS + 58;
-      var tilt = [-4, 3, 3, -3, -2, 4];
+      // Fit the rows between the heading and the button: each row is the sleeve, the disc
+      // peeking out above it (~.42 of a sleeve) and the caption below it.
+      var headB = heading.offsetTop + heading.offsetHeight + 12, ctaT = vh - cta.offsetHeight - vh * 0.06 - 12;
+      var rows = Math.ceil(n / 2), CAP = 30, PEEK = 0.42, avail = ctaT - headB;
+      FS = Math.min(vw * 0.36, 170, (avail - rows * CAP) / (rows * (1 + PEEK)));
+      var pitch = FS * (1 + PEEK) + CAP, used = rows * pitch;
+      var r0 = headB + (avail - used) / 2 + FS * PEEK + FS / 2;
+      var c0 = vw * 0.28, c1 = vw * 0.72;
+      var tilt = [-3, 2, 2, -2, -2, 3];
       for (var j = 0; j < n; j++) {
         // two columns; an odd last record sits in the middle
         var col = (j === n - 1 && n % 2) ? cx : (j % 2 ? c1 : c0);
-        finals.push({ x: col, y: r0 + Math.floor(j / 2) * gapY + (j % 2) * 16, r: tilt[j % 6] });
+        finals.push({ x: col, y: r0 + Math.floor(j / 2) * pitch, r: tilt[j % 6] });
       }
     }
 
