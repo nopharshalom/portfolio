@@ -10,7 +10,7 @@
     "virtual reality", "AI",
     // hardware
     "robotics", "Raspberry Pi & ESP32", "computer vision", "3D printing & laser cutting", "Fusion 360",
-    "leadership", "+ more"];
+    "leadership"];
   var colors = ["var(--card)", "var(--denim-lt)", "var(--card)", "var(--tan)", "var(--card)", "var(--paper-dk)"];
   document.getElementById("skills").innerHTML = skills.map(function (s, i) {
     var r = ((i * 37) % 9) - 4;
