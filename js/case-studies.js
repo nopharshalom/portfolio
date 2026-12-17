@@ -15,7 +15,7 @@
     var cover = p.cover
       ? '<span class="cs-cover cut" style="--r:' + (i % 2 ? 2 : -2) + 'deg"><span class="paper"><img src="' + p.cover + '" alt="" loading="lazy"></span></span>'
       : '<span class="cs-cover cut" style="--r:' + (i % 2 ? 2 : -2) + 'deg"><span class="paper"><span class="ph"><span>cover image</span></span></span></span>';
-    return '<a class="cs-row sketch reveal' + (p.placeholder ? " is-empty" : "") + '" style="--r:' + rot[i % 5] + 'deg" href="project.html?p=' + p.slug + '">' +
+    return '<a class="cs-row sketch reveal' + (p.placeholder ? " is-empty" : "") + '" style="--r:' + rot[i % 5] + 'deg" href="' + (p.placeholder ? "project.html?p=" + p.slug : "work/" + p.slug + ".html") + '">' +
       '<span class="mini-record" data-i="' + i + '">' + window.recordMarkup(p, { photo: true }) + '</span>' +
       '<div><h2>' + p.title + '</h2>' +
       '<p class="sub">' + p.subtitle + '</p><p class="body">' + (p.summary || p.blurb) + '</p></div>' +

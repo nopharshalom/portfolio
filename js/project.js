@@ -1,7 +1,7 @@
 /* Case study page: fills in from ?p=slug using js/projects.js (the list) and js/work-data.js (the write-up). */
 (function () {
   var all = window.PROJECTS;
-  var slug = new URLSearchParams(location.search).get("p");
+  var slug = window.PROJECT_SLUG || new URLSearchParams(location.search).get("p");
   var i = Math.max(0, all.findIndex(function (p) { return p.slug === slug; }));
   var p = all[i];
   var $ = function (id) { return document.getElementById(id); };
@@ -104,6 +104,6 @@
   // next real case study
   var next = all[(i + 1) % all.length];
   for (var k = 1; k < all.length && next.placeholder; k++) next = all[(i + 1 + k) % all.length];
-  $("p-next").href = "project.html?p=" + next.slug;
+  $("p-next").href = "work/" + next.slug + ".html";
   $("p-next-title").textContent = next.title;
 })();

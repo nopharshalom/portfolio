@@ -18,7 +18,7 @@
   var records = projects.map(function (p, k) {
     var a = document.createElement("a");
     a.className = "record";
-    a.href = "project.html?p=" + p.slug;
+    a.href = "work/" + p.slug + ".html";
     a.setAttribute("aria-label", p.title + ": " + p.subtitle);
     window.styleRecord(a, p);
     a.innerHTML = window.recordMarkup(p, { caption: true, photo: true });

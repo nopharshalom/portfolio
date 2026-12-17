@@ -24,7 +24,7 @@
   var here = location.pathname.split("/").pop() || "index.html";
   document.querySelectorAll(".nav-links a").forEach(function (a) {
     var target = a.getAttribute("href");
-    if (target === here || (here === "project.html" && target === "case-studies.html")) a.classList.add("is-active");
+    if (target === here || ((here === "project.html" || /\/work\//.test(location.pathname)) && target === "case-studies.html")) a.classList.add("is-active");
   });
 
   // 4. Footer year.
