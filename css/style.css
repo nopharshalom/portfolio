@@ -303,9 +303,9 @@ h1, h2, h3, p, figure, dl, dd { margin: 0; }
 .meta dt { font-size: 12px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
 .meta dd { margin-top: 6px; font-size: 16px; }
 .meta div::before { content: ""; position: absolute; top: 0; left: 0; right: 0; border-top: 2.5px solid var(--ink); filter: var(--rough); }
-.proj-cover { margin: 10px var(--pad) 0; max-width: 1340px; }
-@media (min-width: 1420px) { .proj-cover { margin-left: auto; margin-right: auto; } }
-.proj-cover .paper img { max-height: 78vh; object-fit: contain; background: var(--paper); }
+/* the frame hugs the photo: tall covers stay narrower instead of sitting in a wide frame */
+.proj-cover { margin: 10px auto 0; width: fit-content; max-width: min(1340px, calc(100% - 2 * var(--pad))); }
+.proj-cover .paper img { width: auto; max-width: 100%; max-height: 78vh; }
 .proj-hero h1.long { font-size: clamp(40px, 5.6vw, 88px); line-height: .92; max-width: 16ch; }
 .proj-content { max-width: 860px; min-width: 0; }
 .proj-content > * + * { margin-top: 18px; }
