@@ -1,0 +1,150 @@
+{
+ "items": [
+  {
+   "section": "pencil",
+   "position": 16,
+   "item": {
+    "src": "archive/other/pencil/17.webp",
+    "w": 1484,
+    "h": 1204,
+    "link": null,
+    "video": false
+   },
+   "original_src": "assets/other/pencil/17.webp"
+  },
+  {
+   "section": "pencil",
+   "position": 19,
+   "item": {
+    "src": "archive/other/pencil/20.webp",
+    "w": 1132,
+    "h": 1352,
+    "link": null,
+    "video": false
+   },
+   "original_src": "assets/other/pencil/20.webp"
+  },
+  {
+   "section": "pencil",
+   "position": 20,
+   "item": {
+    "src": "archive/other/pencil/21.webp",
+    "w": 658,
+    "h": 876,
+    "link": null,
+    "video": false
+   },
+   "original_src": "assets/other/pencil/21.webp"
+  },
+  {
+   "section": "pencil",
+   "position": 21,
+   "item": {
+    "src": "archive/other/pencil/22.webp",
+    "w": 1044,
+    "h": 1220,
+    "link": null,
+    "video": false
+   },
+   "original_src": "assets/other/pencil/22.webp"
+  },
+  {
+   "section": "pencil",
+   "position": 23,
+   "item": {
+    "src": "archive/other/pencil/24.webp",
+    "w": 658,
+    "h": 658,
+    "link": null,
+    "video": false
+   },
+   "original_src": "assets/other/pencil/24.webp"
+  },
+  {
+   "section": "pencil",
+   "position": 25,
+   "item": {
+    "src": "archive/other/pencil/26.webp",
+    "w": 912,
+    "h": 1332,
+    "link": null,
+    "video": false
+   },
+   "original_src": "assets/other/pencil/26.webp"
+  },
+  {
+   "section": "pencil",
+   "position": 26,
+   "item": {
+    "src": "archive/other/pencil/27.webp",
+    "w": 1192,
+    "h": 1216,
+    "link": null,
+    "video": false
+   },
+   "original_src": "assets/other/pencil/27.webp"
+  },
+  {
+   "section": "pencil",
+   "position": 28,
+   "item": {
+    "src": "archive/other/pencil/29.webp",
+    "w": 820,
+    "h": 1228,
+    "link": null,
+    "video": false
+   },
+   "original_src": "assets/other/pencil/29.webp"
+  },
+  {
+   "section": "mockups",
+   "position": 18,
+   "item": {
+    "src": "archive/other/mockups/19.webp",
+    "w": 1800,
+    "h": 1479,
+    "link": null,
+    "video": false
+   },
+   "original_src": "assets/other/mockups/19.webp"
+  },
+  {
+   "section": "animations",
+   "position": 5,
+   "item": {
+    "src": "archive/other/animations/06.gif",
+    "w": 1280,
+    "h": 720,
+    "link": null,
+    "video": false
+   },
+   "original_src": "assets/other/animations/06.gif"
+  }
+ ],
+ "sections": [
+  {
+   "key": "new",
+   "name": "new work",
+   "items": [
+    {
+     "placeholder": true,
+     "w": 4,
+     "h": 5,
+     "caption": "your next piece"
+    },
+    {
+     "placeholder": true,
+     "w": 16,
+     "h": 10,
+     "caption": "your next piece"
+    },
+    {
+     "placeholder": true,
+     "w": 1,
+     "h": 1,
+     "caption": "your next piece"
+    }
+   ]
+  }
+ ]
+}

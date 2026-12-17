@@ -157,13 +157,6 @@ window.OTHER_WORK = [
     "video": false
    },
    {
-    "src": "assets/other/pencil/17.webp",
-    "w": 1484,
-    "h": 1204,
-    "link": null,
-    "video": false
-   },
-   {
     "src": "assets/other/pencil/18.webp",
     "w": 1576,
     "h": 1204,
@@ -178,37 +171,9 @@ window.OTHER_WORK = [
     "video": false
    },
    {
-    "src": "assets/other/pencil/20.webp",
-    "w": 1132,
-    "h": 1352,
-    "link": null,
-    "video": false
-   },
-   {
-    "src": "assets/other/pencil/21.webp",
-    "w": 658,
-    "h": 876,
-    "link": null,
-    "video": false
-   },
-   {
-    "src": "assets/other/pencil/22.webp",
-    "w": 1044,
-    "h": 1220,
-    "link": null,
-    "video": false
-   },
-   {
     "src": "assets/other/pencil/23.webp",
     "w": 1172,
     "h": 1332,
-    "link": null,
-    "video": false
-   },
-   {
-    "src": "assets/other/pencil/24.webp",
-    "w": 658,
-    "h": 658,
     "link": null,
     "video": false
    },
@@ -220,30 +185,9 @@ window.OTHER_WORK = [
     "video": false
    },
    {
-    "src": "assets/other/pencil/26.webp",
-    "w": 912,
-    "h": 1332,
-    "link": null,
-    "video": false
-   },
-   {
-    "src": "assets/other/pencil/27.webp",
-    "w": 1192,
-    "h": 1216,
-    "link": null,
-    "video": false
-   },
-   {
     "src": "assets/other/pencil/28.webp",
     "w": 1100,
     "h": 1516,
-    "link": null,
-    "video": false
-   },
-   {
-    "src": "assets/other/pencil/29.webp",
-    "w": 820,
-    "h": 1228,
     "link": null,
     "video": false
    },
@@ -533,13 +477,6 @@ window.OTHER_WORK = [
     "video": false
    },
    {
-    "src": "assets/other/mockups/19.webp",
-    "w": 1800,
-    "h": 1479,
-    "link": null,
-    "video": false
-   },
-   {
     "src": "assets/other/mockups/20.webp",
     "w": 1800,
     "h": 1286,
@@ -658,13 +595,6 @@ window.OTHER_WORK = [
     "video": false
    },
    {
-    "src": "assets/other/animations/06.gif",
-    "w": 1280,
-    "h": 720,
-    "link": null,
-    "video": false
-   },
-   {
     "src": "assets/other/animations/07.mp4",
     "w": null,
     "h": null,
@@ -760,30 +690,6 @@ window.OTHER_WORK = [
     "h": 1350,
     "link": null,
     "video": false
-   }
-  ]
- },
- {
-  "key": "new",
-  "name": "new work",
-  "items": [
-   {
-    "placeholder": true,
-    "w": 4,
-    "h": 5,
-    "caption": "your next piece"
-   },
-   {
-    "placeholder": true,
-    "w": 16,
-    "h": 10,
-    "caption": "your next piece"
-   },
-   {
-    "placeholder": true,
-    "w": 1,
-    "h": 1,
-    "caption": "your next piece"
    }
   ]
  }
