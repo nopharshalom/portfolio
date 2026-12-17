@@ -496,7 +496,7 @@ img, video { -webkit-user-drag: none; user-select: none; -webkit-user-select: no
 .likes .l-gif { width: 40%; left: 27%; top: 6%; --r: 3deg; z-index: 3; }
 .likes .l-t1 { left: 30%; top: 40%; --r: -3deg; z-index: 4; }
 .likes .l-latte { width: 38%; left: 35%; top: 47.5%; transform: rotate(4deg); z-index: 5; }
-.likes .l-froyo { width: 32%; right: 2%; top: 4%; --r: -4deg; z-index: 3; }
+.likes .l-froyo { width: 32%; right: 2%; top: 11%; --r: -4deg; z-index: 3; }
 .likes .l-t2 { right: 6%; top: 52%; --r: 2deg; z-index: 4; }
 .likes .l-kid { width: 26%; left: 10%; top: 54%; transform: rotate(-3deg); z-index: 2; }
 .likes .l-t3 { left: 30%; top: 90%; --r: -2deg; z-index: 6; }
