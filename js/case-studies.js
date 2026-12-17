@@ -9,8 +9,7 @@
     g.items.push(i);
   });
   // empty slots always go last
-  var rank = function (g) { return g.name === "Fall 2026" ? -1 : g.name === "Coming Soon" ? 1 : 0; }; // newest semester first
-  groups.sort(function (a, b) { return rank(a) - rank(b); });
+  groups.sort(function (a, b) { return (a.name === "Coming Soon") - (b.name === "Coming Soon"); });
 
   function row(p, i) {
     var cover = p.cover
