@@ -1,0 +1,90 @@
+{
+ "key": "prototypes",
+ "name": "prototypes",
+ "items": [
+  {
+   "src": "01.webp",
+   "w": 277,
+   "h": 322,
+   "link": "https://angrylemonbrand.webflow.io/",
+   "video": false
+  },
+  {
+   "src": "02.webp",
+   "w": 403,
+   "h": 346,
+   "link": "https://xd.adobe.com/view/406ad131-463c-4c9e-92a0-87c69d67c6ac-1539/screen/63096cb9-0e9f-49eb-a1fb-7ffbd22dc0da",
+   "video": false
+  },
+  {
+   "src": "03.webp",
+   "w": 440,
+   "h": 672,
+   "link": "https://xd.adobe.com/view/7b220c8e-1e7b-494a-a010-a41da475214c-2e71/",
+   "video": false
+  },
+  {
+   "src": "04.webp",
+   "w": 812,
+   "h": 908,
+   "link": "https://nopharshalom.netlify.app/",
+   "video": false
+  },
+  {
+   "src": "05.webp",
+   "w": 325,
+   "h": 314,
+   "link": "https://xd.adobe.com/view/70cbdd32-ab7c-4785-924a-0950f0cc70b4-2598/",
+   "video": false
+  },
+  {
+   "src": "06.webp",
+   "w": 211,
+   "h": 248,
+   "link": "https://www.figma.com/proto/vcz3Lq55myBiO7WibfVCsG/fashion-diary?node-id=1-2&starting-point-node-id=1%3A2&t=0VCabHqTMs8F7nLM-1",
+   "video": false
+  },
+  {
+   "src": "07.webp",
+   "w": 432,
+   "h": 467,
+   "link": "https://www.figma.com/proto/mTRUk1jygEFuKGw9nuATLQ/Inch-Scale%2C-Water-Intake-app?page-id=0%3A1&node-id=1-2&node-type=canvas&viewport=585%2C494%2C0.57&t=Vbm47ti8tHbdYbLn-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1%3A2&show-proto-sidebar=1",
+   "video": false
+  },
+  {
+   "src": "08.webp",
+   "w": 181,
+   "h": 168,
+   "link": "https://www.figma.com/proto/W2zYckdPtw8e5RtRYSFKO9/SYN-2-ClimateQuest?page-id=0%3A1&node-id=1-2&p=f&viewport=242%2C258%2C0.33&t=btviHGjKHau3ZHXX-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1%3A2",
+   "video": false
+  },
+  {
+   "src": "09.webp",
+   "w": 395,
+   "h": 389,
+   "link": "https://xd.adobe.com/view/3e369b9a-242f-4100-8c32-2d9d3c191da0-6b65/",
+   "video": false
+  },
+  {
+   "src": "10.webp",
+   "w": 241,
+   "h": 277,
+   "link": "https://xd.adobe.com/view/44f7d25e-aa8d-42e0-bcbb-10ab8b9e3f26-11a4/",
+   "video": false
+  },
+  {
+   "src": "11.webp",
+   "w": 395,
+   "h": 519,
+   "link": "https://xd.adobe.com/view/02ea881c-2891-4bd6-87df-75f0b468c712-57b9/",
+   "video": false
+  },
+  {
+   "src": "12.webp",
+   "w": 1075,
+   "h": 686,
+   "link": "https://www.figma.com/proto/pJAYcmK8BDTe7QoTlvlFAe/music-gallery?node-id=6-30&starting-point-node-id=6%3A30",
+   "video": false
+  }
+ ]
+}

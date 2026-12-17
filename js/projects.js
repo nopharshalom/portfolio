@@ -82,7 +82,7 @@ window.PROJECTS = [
     num: "05",
     title: "Stay/Switch",
     fullTitle: "Stay/Switch",
-    subtitle: "**stay on your train, or switch?**",
+    subtitle: "stay on your train, or switch?",
     summary: "With two fellow classmates, a background decision companion for NYC subway commuters: when a disruption hits, one alert tells you whether to stay on your train or switch.",
     category: "Newest · 2026",
     tags: ["newest · 2026"],
